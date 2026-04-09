@@ -45,6 +45,8 @@ Convenience
 
  - [Thesi](https://github.com/chriszielinski/Thesi) 🧝‍♀️ — A plugin that formats your headings and offers shorthand syntax for callouts, images, and links.
 
+* [MacDownDocumentStats](https://github.com/teloscientist-hub/MacDownDocumentStats) - Shows document statistics such as lines, words, characters, and file dates.
+
 
 Development
 ===========
