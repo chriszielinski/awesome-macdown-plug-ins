@@ -70,3 +70,4 @@ Attributions
 ============
 
  - [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) — A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects. _Awesome MacDown Plug-Ins_ is based on the infrastructure written by the wonderful people at _Awesome iOS_.
+ - [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
